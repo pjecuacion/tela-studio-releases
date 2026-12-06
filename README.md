@@ -5,7 +5,7 @@ prompts, pictures and videos stay on your PC.
 
 **Download:** [tela-studio-setup.exe](https://github.com/pjecuacion/tela-studio-releases/releases/latest/download/tela-studio-setup.exe) (about 55 MB). More about the app: https://princeapps.app/tela-studio
 
-This is an early release (version 1.0.0-rc.8). It has been tested on one PC only; please expect rough edges.
+This is an early release (version 1.0.0-rc.9). It has been tested on one PC only; please expect rough edges.
 
 ### What you need
 - Windows 11, 64-bit.
