@@ -1,0 +1,47 @@
+tela studio - Terms of use
+Version 1.0.0-rc.8
+
+Please read this before you install. By installing or using tela studio you agree to these terms.
+
+1. What tela studio is
+tela studio is a free desktop app that makes video clips on your own PC. It is a control page: it starts other
+people's software (tela) and AI models (the MiniMax H3 family) and shows you the results. Those parts are NOT
+inside this installer. You point the app to copies you already have, or the app downloads them for you from
+their makers' own pages.
+
+2. Price
+tela studio is free of charge. You may install and use it on your own PCs. You may not sell it or rent it out.
+All other rights in the app itself stay with its author.
+
+3. The other licences you must follow
+Each part keeps its own licence, and you must follow them. The app shows them in "About, rules and licences".
+ - MiniMax H3 models (and add-ons made from them): the MiniMax H3 Community License Agreement. It does NOT
+   cover use in the European Union, the United Kingdom, the Republic of Korea or the United States of America.
+   Do not use the models, or share what they make, in those places unless MiniMax has given you a licence. It
+   also has rules on commercial use and a list of banned uses (its Exhibit A).
+ - tela: the Sfumato Source-Available Community License 1.0.
+ - The other parts are listed in THIRD_PARTY_NOTICES inside the app.
+The first time you open the app it shows the rules that come from these licences. The app makes nothing until
+you accept them.
+
+4. What you must not do
+Do not use tela studio to: copy a real person's face or voice without their consent; make anything that exploits
+or harms minors; spread false information meant to harm people or sway elections; harass anyone; make fake
+reviews; train or improve another AI model with the models or their output; or do anything else the licences
+above forbid. When you post or share a video, say clearly that it is machine-generated (AI-made).
+
+5. Your videos
+What you make is your responsibility. The author of tela studio does not see it, store it or check it.
+Everything stays on your PC.
+
+6. Reporting misuse
+If you see tela studio being misused, report it by email: hello@princeapps.app
+
+7. No warranty
+tela studio is provided "as is", without warranty of any kind. To the extent the law allows, the author is not
+liable for any damage or loss that comes from using it, including lost files, hardware problems or claims made
+by others about what you made.
+
+8. Changes and ending
+These terms may change with a new version. If you break them, your right to use the app ends. You can stop at
+any time by uninstalling the app; your videos, settings and downloaded models stay on your PC.
