@@ -1,5 +1,5 @@
 tela studio - Terms of use
-Version 1.0.0-rc.9
+Version 1.0.0-rc.10
 
 Please read this before you install. By installing or using tela studio you agree to these terms.
 
