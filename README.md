@@ -32,8 +32,10 @@ This is an early release. It has been tested on one PC only; please expect rough
 - You are responsible for what you make. The app comes with no warranty.
 
 ### Credits
-Powered by MiniMax H3. Runs on tela (Sfumato). Full list of parts and licences: "About, rules and licences"
-inside the app.
+tela studio runs on the [tela engine](https://github.com/sfumato-ai/tela) by Sfumato and the
+[MiniMax H3 models](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE) by MiniMax. It is a separate
+app, and it is not made or endorsed by either of them. Full list of parts and licences: "About, rules and
+licences" inside the app.
 
 ### Report a problem or misuse
 Email hello@princeapps.app
