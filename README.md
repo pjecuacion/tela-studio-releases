@@ -3,7 +3,7 @@
 Make AI video clips with sound on your own PC, with the MiniMax H3 models. Free. Nothing is uploaded: your
 prompts, pictures and videos stay on your PC.
 
-**Download:** [tela-studio-setup.exe](https://github.com/pjecuacion/tela-studio-releases/releases/latest/download/tela-studio-setup.exe) (about 55 MB). More about the app: https://princeapps.app/tela-studio
+**Download:** [tela-studio-setup.exe](https://github.com/pjecuacion/tela-studio-releases/releases/latest/download/tela-studio-setup.exe) (about 60 MB). More about the app: https://princeapps.app/tela-studio
 
 This is an early release. It has been tested on one PC only; please expect rough edges.
 
