@@ -1,5 +1,5 @@
 tela studio - Terms of use
-Version 1.19.2
+Version 1.20.0
 
 Please read this before you install. By installing or using tela studio you agree to these terms.
 
