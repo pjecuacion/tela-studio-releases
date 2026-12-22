@@ -12,6 +12,7 @@ tela studio is a page and helper that starts other people's software and models.
 | FastAPI, Starlette, Pydantic | the app's local web server | MIT, BSD-3-Clause, MIT | https://fastapi.tiangolo.com |
 | Uvicorn, HTTPX | the app's local web server and its calls to tela | BSD-3-Clause | https://www.uvicorn.org, https://www.python-httpx.org |
 | NumPy | sound maths | BSD-3-Clause | https://numpy.org |
+| Archivo | the typeface of the page (its licence is in `static/fonts/OFL.txt`) | SIL OFL 1.1 | https://github.com/Omnibus-Type/Archivo |
 | Pillow | reads and resizes pictures | MIT-CMU | https://python-pillow.org |
 | pywebview, pythonnet, clr-loader, bottle, proxy-tools | the app's own window | BSD-3-Clause, MIT, MIT, MIT, MIT | https://pywebview.flowrl.com |
 | Microsoft Edge WebView2 (part of Windows) | draws the app's window | Microsoft software licence | https://developer.microsoft.com/microsoft-edge/webview2 |
